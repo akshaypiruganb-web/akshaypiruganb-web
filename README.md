@@ -1,16 +1,16 @@
 ## Hi there 👋
 
-<!--
-**akshaypiruganb-web/akshaypiruganb-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Akshay**, a first-year CSE student at VIT Vellore and an aspiring developer.
 
-Here are some ideas to get you started:
+- 🔭 Currently working on: getting better at **Python** and **SQL**
+- 🌱 Currently learning: **web development**
+- 👯 Looking to collaborate on: small projects and beginner-friendly ideas
+- 💬 Ask me about: JJK, Minecraft, or how to survive first-year CSE 😅
+- 📫 Reach me: [LinkedIn](YOUR_LINKEDIN_URL)
+- 😄 Pronouns: He/Him
+- ⚡ Fun fact: I'm an athlete, a big JJK fan, and a Minecraft builder 🎮
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+*Building stuff, breaking stuff, learning along the way.* 🚀
