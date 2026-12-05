@@ -1,15 +1,23 @@
-## Hi there 👋
+### Hey there! 👋
 
-I'm **Akshay**, a first-year CSE student at VIT Vellore and an aspiring developer.
+I'm Akshay, an aspiring developer based in India.
 
-- 🔭 Currently working on: getting better at **Python** ,**SQL** and **C**
-- 🌱 Currently learning: **web development**
-- 👯 Looking to collaborate on: small projects and beginner-friendly ideas
-- 💬 Ask me about: Anime, Minecraft, or how to survive first-year CSE 😅
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I'm an athlete, a big JJK fan, and a Minecraft builder 🎮
+I'm a first-year CSE student at VIT Vellore.
+
+If I have an idea, I want to build it and ship it.
+
+My main tech stack is Python and SQL, and web development is next on my list.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
+I don't have pinned projects yet, but I'm working on changing that.
+
+**Fun Facts:**
+
+• Jujutsu Kaisen is my favorite anime
+• I'm an athlete
+• I play Minecraft
+• Ask me about: anime , gym , building things or surviving first year computer science 😅
+- **Currently learning:** web development
 *Building stuff, breaking stuff, learning along the way.* 🚀
