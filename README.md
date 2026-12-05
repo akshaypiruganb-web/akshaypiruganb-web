@@ -2,11 +2,10 @@
 
 I'm **Akshay**, a first-year CSE student at VIT Vellore and an aspiring developer.
 
-- 🔭 Currently working on: getting better at **Python** and **SQL**
+- 🔭 Currently working on: getting better at **Python** ,**SQL** and **C**
 - 🌱 Currently learning: **web development**
 - 👯 Looking to collaborate on: small projects and beginner-friendly ideas
-- 💬 Ask me about: JJK, Minecraft, or how to survive first-year CSE 😅
-- 📫 Reach me: [LinkedIn](YOUR_LINKEDIN_URL)
+- 💬 Ask me about: Anime, Minecraft, or how to survive first-year CSE 😅
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I'm an athlete, a big JJK fan, and a Minecraft builder 🎮
 
