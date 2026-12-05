@@ -20,4 +20,5 @@ I don't have pinned projects yet, but I'm working on changing that.
 • I play Minecraft
 • Ask me about: anime , gym , building things or surviving first year computer science 😅
 - **Currently learning:** web development
+
 *Building stuff, breaking stuff, learning along the way.* 🚀
